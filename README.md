@@ -75,7 +75,12 @@ Privacy-first digital vault securing local files & folders with face enrollment,
 <sub>`Python` · `Streamlit` · `OpenCV SFace` · `HTML/CSS/JS` · `Groq`</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://www.linkedin.com/in/shuraiq-ahmed"><img src="assets/cta-panel.svg" alt="Let's Build Something Real — Connect on LinkedIn or Email" width="100%"/></a>
+<a href="https://shuraique.github.io/portfolio/"><img src="assets/cta-top.svg" alt="Let's Build Something Real — Internships Bengaluru" width="100%"/></a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/shuraiq-ahmed"><img src="assets/cta-btn-linkedin.svg" alt="Connect on LinkedIn" width="48%"/></a>
+  <a href="mailto:shuraiqak2005@gmail.com"><img src="assets/cta-btn-email.svg" alt="Send Direct Email" width="48%"/></a>
+</p>
+<a href="https://shuraique.github.io/portfolio/"><img src="assets/cta-btn-portfolio.svg" alt="Open Live Portfolio Website" width="100%"/></a>
 
 **[Live Portfolio ↗](https://shuraique.github.io/portfolio/)** · **[LinkedIn ↗](https://www.linkedin.com/in/shuraiq-ahmed)** · **[Email ↗](mailto:shuraiqak2005@gmail.com)**  
 Ready to relocate to **Bengaluru (Bangalore)** for internships & entry-level roles across **Full-Stack Web**, **Data Science / Applied AI**, and **Applied Security**.  
