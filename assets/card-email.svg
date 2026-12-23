@@ -1,23 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 286 68" width="286" height="68">
   <defs>
-    <linearGradient id="bg_btn-email.svg" x1="0" y1="0" x2="1" y2="1">
+    <linearGradient id="bg_email" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#0a1c36"/>
       <stop offset="100%" stop-color="#050d1a"/>
     </linearGradient>
-    <radialGradient id="gl_btn-email.svg" cx="14%" cy="50%" r="55%">
+    <radialGradient id="gl_email" cx="14%" cy="50%" r="55%">
       <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/>
       <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="top_btn-email.svg" x1="0" y1="0" x2="1" y2="0">
+    <linearGradient id="top_email" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.95"/>
       <stop offset="60%" stop-color="#38bdf8" stop-opacity="0.25"/>
       <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
     </linearGradient>
   </defs>
-  <rect width="286" height="68" rx="12" fill="url(#bg_btn-email.svg)"/>
-  <rect width="286" height="68" rx="12" fill="url(#gl_btn-email.svg)"/>
+  <rect width="286" height="68" rx="12" fill="url(#bg_email)"/>
+  <rect width="286" height="68" rx="12" fill="url(#gl_email)"/>
   <rect x="0.75" y="0.75" width="284.5" height="66.5" rx="11.5" fill="none" stroke="#1e3f6e" stroke-width="1.2"/>
-  <rect x="12" y="0.75" width="262" height="2.2" rx="1.1" fill="url(#top_btn-email.svg)"/>
+  <rect x="12" y="0.75" width="262" height="2.2" rx="1.1" fill="url(#top_email)"/>
 
   <!-- Icon badge -->
   <rect x="14" y="13" width="42" height="42" rx="10" fill="#07162a" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.2"/>
