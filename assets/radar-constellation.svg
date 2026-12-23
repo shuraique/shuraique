@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="100%">
+  <defs>
+    <radialGradient id="cbg" cx="50%" cy="50%" r="58%">
+      <stop offset="0%" stop-color="#0d284d"/>
+      <stop offset="55%" stop-color="#091830"/>
+      <stop offset="100%" stop-color="#050d1a"/>
+    </radialGradient>
+    <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.0"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.16"/>
+    </linearGradient>
+    <pattern id="pgrid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M 44 0 L 0 0 0 44" fill="none" stroke="#1e3a5f" stroke-opacity="0.22" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="300" rx="14" fill="url(#cbg)"/>
+  <rect width="1200" height="300" rx="14" fill="url(#pgrid)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="298.5" rx="13.5" fill="none" stroke="#1e3f6e" stroke-width="1.3"/>
+
+  <!-- Twinkling background stars -->
+  <g fill="#f8fafc">
+    <circle cx="95" cy="48" r="1.4"><animate attributeName="opacity" values="0.2;1;0.2" dur="3.1s" repeatCount="indefinite"/></circle>
+    <circle cx="215" cy="240" r="1.2"><animate attributeName="opacity" values="0.8;0.15;0.8" dur="2.7s" repeatCount="indefinite"/></circle>
+    <circle cx="340" cy="60" r="1.5"><animate attributeName="opacity" values="0.3;0.9;0.3" dur="4.2s" repeatCount="indefinite"/></circle>
+    <circle cx="870" cy="52" r="1.3"><animate attributeName="opacity" values="1;0.2;1" dur="3.4s" repeatCount="indefinite"/></circle>
+    <circle cx="1010" cy="252" r="1.6"><animate attributeName="opacity" values="0.2;0.95;0.2" dur="2.9s" repeatCount="indefinite"/></circle>
+    <circle cx="1110" cy="84" r="1.2"><animate attributeName="opacity" values="0.7;0.15;0.7" dur="3.8s" repeatCount="indefinite"/></circle>
+    <circle cx="140" cy="150" r="1.1"><animate attributeName="opacity" values="0.15;0.85;0.15" dur="4.5s" repeatCount="indefinite"/></circle>
+    <circle cx="1060" cy="168" r="1.2"><animate attributeName="opacity" values="0.9;0.2;0.9" dur="3.0s" repeatCount="indefinite"/></circle>
+  </g>
+
+  <!-- Central constellation & radar rings -->
+  <g transform="translate(600,150)">
+    <circle r="118" fill="url(#coreGlow)"/>
+    <ellipse rx="360" ry="102" fill="none" stroke="#3b82f6" stroke-opacity="0.24" stroke-width="1.2" stroke-dasharray="6 8"/>
+    <ellipse rx="240" ry="74" fill="none" stroke="#38bdf8" stroke-opacity="0.32" stroke-width="1.2" stroke-dasharray="10 10"/>
+    <circle r="92" fill="none" stroke="#2dd4bf" stroke-opacity="0.28" stroke-width="1">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="32s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="54" fill="none" stroke="#38bdf8" stroke-opacity="0.6" stroke-width="1.5" stroke-dasharray="26 12">
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="18s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Radar sweep arc -->
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="7s" repeatCount="indefinite"/>
+      <path d="M0,0 L92,0 A92,92 0 0,1 65,65 Z" fill="url(#sweep)"/>
+    </g>
+
+    <!-- Energy pulse ring -->
+    <circle r="40" fill="none" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.5">
+      <animate attributeName="r" values="40;108" dur="3.2s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-opacity" values="0.6;0" dur="3.2s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Constellation links -->
+    <line x1="0" y1="0" x2="-310" y2="-56" stroke="#2dd4bf" stroke-opacity="0.35" stroke-width="1.2"/>
+    <line x1="0" y1="0" x2="-220" y2="74" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1.2"/>
+    <line x1="0" y1="0" x2="298" y2="-56" stroke="#818cf8" stroke-opacity="0.35" stroke-width="1.2"/>
+    <line x1="0" y1="0" x2="232" y2="74" stroke="#3b82f6" stroke-opacity="0.35" stroke-width="1.2"/>
+    <line x1="0" y1="0" x2="0" y2="-102" stroke="#fbbf24" stroke-opacity="0.35" stroke-width="1.2"/>
+
+    <!-- Central Core -->
+    <circle r="40" fill="#050d1a" stroke="#38bdf8" stroke-width="2"/>
+    <text x="0" y="-2" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', ui-monospace, Menlo, monospace" font-size="16" font-weight="800" fill="#38bdf8">&lt;SAK/&gt;</text>
+    <text x="0" y="14" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', ui-monospace, Menlo, monospace" font-size="8.2" font-weight="700" fill="#94a3b8" letter-spacing="1.2">5 SYSTEMS</text>
+
+    <!-- 5 Project Nodes with labels & pulse -->
+    <g transform="translate(-310,-56)">
+      <circle r="9" fill="#2dd4bf" fill-opacity="0.2"><animate attributeName="r" values="8;14;8" dur="2.4s" repeatCount="indefinite"/></circle>
+      <circle r="5" fill="#2dd4bf"/>
+      <rect x="-152" y="-17" width="138" height="34" rx="7" fill="#050d1a" fill-opacity="0.92" stroke="#2dd4bf" stroke-opacity="0.6"/>
+      <text x="-83" y="-2" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#f8fafc">01 · RetinaXAI</text>
+      <text x="-83" y="11" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', ui-monospace, Menlo, monospace" font-size="8.5" fill="#2dd4bf">AUC 0.9244 · GRAD-CAM</text>
+    </g>
+
+    <g transform="translate(-220,74)">
+      <circle r="9" fill="#38bdf8" fill-opacity="0.2"><animate attributeName="r" values="8;14;8" dur="2.8s" repeatCount="indefinite"/></circle>
+      <circle r="5" fill="#38bdf8"/>
+      <rect x="-158" y="-17" width="144" height="34" rx="7" fill="#050d1a" fill-opacity="0.92" stroke="#38bdf8" stroke-opacity="0.6"/>
+      <text x="-86" y="-2" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#f8fafc">02 · Creamish Glow</text>
+      <text x="-86" y="11" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', ui-monospace, Menlo, monospace" font-size="8.5" fill="#38bdf8">LIVE · RAZORPAY + LABELS</text>
+    </g>
+
+    <g transform="translate(298,-56)">
+      <circle r="9" fill="#818cf8" fill-opacity="0.2"><animate attributeName="r" values="8;14;8" dur="2.6s" repeatCount="indefinite"/></circle>
+      <circle r="5" fill="#818cf8"/>
+      <rect x="14" y="-17" width="154" height="34" rx="7" fill="#050d1a" fill-opacity="0.92" stroke="#818cf8" stroke-opacity="0.6"/>
+      <text x="91" y="-2" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#f8fafc">03 · KoreanGlow</text>
+      <text x="91" y="11" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', ui-monospace, Menlo, monospace" font-size="8.5" fill="#818cf8">LIVE · SHIPROCKET + MAIL</text>
+    </g>
+
+    <g transform="translate(232,74)">
+      <circle r="9" fill="#3b82f6" fill-opacity="0.2"><animate attributeName="r" values="8;14;8" dur="3.0s" repeatCount="indefinite"/></circle>
+      <circle r="5" fill="#3b82f6"/>
+      <rect x="14" y="-17" width="140" height="34" rx="7" fill="#050d1a" fill-opacity="0.92" stroke="#3b82f6" stroke-opacity="0.6"/>
+      <text x="84" y="-2" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#f8fafc">04 · ILMS</text>
+      <text x="84" y="11" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', ui-monospace, Menlo, monospace" font-size="8.5" fill="#3b82f6">FLASK · SQLITE · 3 ROLES</text>
+    </g>
+
+    <g transform="translate(0,-102)">
+      <circle r="9" fill="#fbbf24" fill-opacity="0.2"><animate attributeName="r" values="8;14;8" dur="2.3s" repeatCount="indefinite"/></circle>
+      <circle r="5" fill="#fbbf24"/>
+      <rect x="-76" y="-42" width="152" height="32" rx="7" fill="#050d1a" fill-opacity="0.92" stroke="#fbbf24" stroke-opacity="0.6"/>
+      <text x="0" y="-27" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#f8fafc">05 · Face Vault</text>
+      <text x="0" y="-15" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', ui-monospace, Menlo, monospace" font-size="8.5" fill="#fbbf24">OPENCV SFACE · GROQ</text>
+    </g>
+  </g>
+</svg>

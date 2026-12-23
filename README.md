@@ -11,21 +11,29 @@
 </tr>
 </table>
 
+<img src="assets/titlecard-anim.svg" alt="Building Production Web, Explainable AI & Applied Security" width="100%"/>
+
 </div>
 
 <img src="assets/divider.svg" alt="" width="100%"/>
 
 <img src="assets/h-about.svg" alt="About Me" width="100%"/>
 
-I'm **Shuraique Ahmed Kamal**, a **B.E. in CSE (Data Science)** engineer at **Anjuman Institute of Technology and Management (AITM), Bhatkal (VTU, 2023–2027)** who builds **production web platforms**, **explainable AI medical-imaging systems**, and **privacy-first security tools**.
+<img src="assets/terminal-anim.svg" alt="Live developer terminal summary" width="100%"/>
 
-- **Production Delivery:** Shipped 2 live commercial e-commerce websites (**[creamishglow.com](https://creamishglow.com/)** & **[koreanglowbeauty.in](https://koreanglowbeauty.in/)**) integrated with **Razorpay**, **Shiprocket**, **automatic admin shipping labels**, and automated order emails.
-- **Applied AI & Research:** Co-engineered a multi-task **EfficientNet-B3 + Grad-CAM** retinal screening system trained on **1,548 IDRiD images**, achieving **0.9244 ROC-AUC** on Diabetic Macular Edema detection and **93.75%** sight-threatening DR referral sensitivity.
+<br/>
+
+- **Production Delivery:** Shipped **2 live commercial e-commerce websites** (**[creamishglow.com](https://creamishglow.com/)** & **[koreanglowbeauty.in](https://koreanglowbeauty.in/)**) integrated with **Razorpay**, **Shiprocket**, **automatic admin shipping labels**, and automated order emails.
+- **Applied AI & Research:** Co-engineered **RetinaXAI**, a multi-task **EfficientNet-B3 + Grad-CAM** retinal screening system trained on **1,548 IDRiD images**, achieving **0.9244 ROC-AUC** on Diabetic Macular Edema detection and **93.75%** sight-threatening DR referral sensitivity.
 - **Full-Stack & Security:** Built **ILMS** (multi-role Flask + SQLite + Vite library platform) and **Face Vault** (local biometric file/folder encryption utility powered by **OpenCV SFace** + **Groq**).
 
 <img src="assets/divider.svg" alt="" width="100%"/>
 
-<img src="assets/h-projects.svg" alt="Featured Projects" width="100%"/>
+<img src="assets/h-projects.svg" alt="Featured Systems" width="100%"/>
+
+<img src="assets/radar-constellation.svg" alt="Animated constellation of 5 core engineering systems" width="100%"/>
+
+<br/>
 
 <table>
 <tr>
@@ -82,6 +90,10 @@ Open to internships and full-time engineering roles across **Full-Stack Web**, *
 
 <img src="assets/h-stack.svg" alt="Tech Stack & Integrations" width="100%"/>
 
+<img src="assets/marquee-stack.svg" alt="Scrolling Tech Stack Marquee" width="100%"/>
+
+<br/>
+
 <img src="assets/tech-stack.svg" alt="Languages, Frameworks, AI & Commerce Integrations" width="100%"/>
 
 <img src="assets/divider.svg" alt="" width="100%"/>
@@ -97,7 +109,7 @@ Open to internships and full-time engineering roles across **Full-Stack Web**, *
 
 <img src="assets/divider.svg" alt="" width="100%"/>
 
-<img src="assets/h-connect.svg" alt="Connect" width="100%"/>
+<img src="assets/h-connect.svg" alt="Connect & Live Activity" width="100%"/>
 
 <div align="center">
 
