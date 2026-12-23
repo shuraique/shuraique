@@ -2,12 +2,14 @@
 
 <img src="assets/hero-banner.svg" alt="Shuraique Ahmed Kamal — Software & Full-Stack Developer" width="100%"/>
 
-<br/>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-shuraiq--ahmed-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shuraiq-ahmed)
-[![Email](https://img.shields.io/badge/Email-shuraiqak2005%40gmail.com-0b2545?style=for-the-badge&logo=gmail&logoColor=38bdf8)](mailto:shuraiqak2005@gmail.com)
-[![Creamish Glow](https://img.shields.io/badge/Live_Store-creamishglow.com-0891b2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://creamishglow.com/)
-[![KoreanGlow Beauty](https://img.shields.io/badge/Live_Store-koreanglowbeauty.in-4f46e5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://koreanglowbeauty.in/)
+<table align="center" width="100%">
+<tr>
+<td width="25%" align="center"><a href="https://www.linkedin.com/in/shuraiq-ahmed"><img src="assets/btn-linkedin.svg" alt="LinkedIn — in/shuraiq-ahmed" width="100%"/></a></td>
+<td width="25%" align="center"><a href="mailto:shuraiqak2005@gmail.com"><img src="assets/btn-email.svg" alt="Email — shuraiqak2005@gmail.com" width="100%"/></a></td>
+<td width="25%" align="center"><a href="https://creamishglow.com/"><img src="assets/btn-creamish.svg" alt="Live Store — creamishglow.com" width="100%"/></a></td>
+<td width="25%" align="center"><a href="https://koreanglowbeauty.in/"><img src="assets/btn-koreanglow.svg" alt="Live Store — koreanglowbeauty.in" width="100%"/></a></td>
+</tr>
+</table>
 
 </div>
 
@@ -66,18 +68,12 @@ Full-stack multi-role library system (**Member / Librarian / Admin**) with 100 a
 Privacy-first digital vault securing local files & folders with face enrollment, in-place encryption, **OpenCV SFace** verification, and a **Groq**-powered Q&A assistant.  
 <sub>`Python` · `Streamlit` · `OpenCV SFace` · `HTML/CSS/JS` · `Groq`</sub>
 </td>
-<td width="50%" valign="middle" align="center">
+<td width="50%" valign="top">
+<a href="https://www.linkedin.com/in/shuraiq-ahmed"><img src="assets/cta-panel.svg" alt="Let's Build Something Real — Connect on LinkedIn or Email" width="100%"/></a>
 
-### Let's Build Something Real
-Open to internships & full-time roles in<br/>
-**Software Engineering · Full-Stack Web**<br/>
-**Data Science · Applied AI · Cybersecurity**
-
-<br/>
-
-[![Connect on LinkedIn](https://img.shields.io/badge/Connect_on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shuraiq-ahmed)
-[![Send Email](https://img.shields.io/badge/Send-Email-38bdf8?style=for-the-badge&logo=gmail&logoColor=050d1a)](mailto:shuraiqak2005@gmail.com)
-
+**[Available for Software &amp; AI Roles](https://www.linkedin.com/in/shuraiq-ahmed)** · **[Email ↗](mailto:shuraiqak2005@gmail.com)**  
+Open to internships and full-time engineering roles across **Full-Stack Web**, **Data Science / Applied AI**, and **Applied Security**.  
+<sub>`Bhatkal, Karnataka, India` · `AITM (VTU) · 2023–2027`</sub>
 </td>
 </tr>
 </table>
