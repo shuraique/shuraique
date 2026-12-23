@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 300" width="100%">
+  <defs>
+    <linearGradient id="pbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#050d1a"/>
+      <stop offset="100%" stop-color="#0e2444"/>
+    </linearGradient>
+    <radialGradient id="pg" cx="85%" cy="32%" r="48%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="580" height="300" rx="14" fill="url(#pbg)"/>
+  <rect width="580" height="300" rx="14" fill="url(#pg)"/>
+  <rect x="0.75" y="0.75" width="578.5" height="298.5" rx="13.5" fill="none" stroke="#1d3d68" stroke-width="1.5"/>
+  <rect x="28" y="24" width="169.6" height="22" rx="4" fill="#818cf8" fill-opacity="0.16" stroke="#818cf8" stroke-opacity="0.5" stroke-width="1"/>
+  <text x="38" y="39" font-family="Consolas, 'SFMono-Regular', ui-monospace, Menlo, monospace" font-size="10" font-weight="700" fill="#818cf8" letter-spacing="0.8">LIVE E-COMMERCE · 2025</text>
+  <text x="28" y="88" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="25" font-weight="800" fill="#f8fafc">KoreanGlow Beauty</text>
+  <text x="28" y="114" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#94a3b8">Commercial e-commerce store with full automation</text>
+  
+  <g transform="translate(362,52)">
+    <rect width="190" height="170" rx="12" fill="#07162a" stroke="#1d3d68" stroke-width="1.2"/>
+    <rect x="14" y="14" width="162" height="16" rx="4" fill="#132c4f"/>
+    <circle cx="24" cy="22" r="3" fill="#ef4444"/><circle cx="34" cy="22" r="3" fill="#f59e0b"/><circle cx="44" cy="22" r="3" fill="#2dd4bf"/>
+    <rect x="14" y="42" width="162" height="32" rx="6" fill="#152e52" stroke="#818cf8" stroke-opacity="0.45"/>
+    <text x="95" y="62" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', ui-monospace, Menlo, monospace" font-size="9.5" font-weight="700" fill="#a5b4fc">STOREFRONT + CART + CHECKOUT</text>
+    <rect x="14" y="84" width="76" height="34" rx="5" fill="#0d2a47" stroke="#38bdf8" stroke-opacity="0.4"/>
+    <text x="52" y="105" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', ui-monospace, Menlo, monospace" font-size="9" fill="#38bdf8">RAZORPAY</text>
+    <rect x="100" y="84" width="76" height="34" rx="5" fill="#0d2a47" stroke="#2dd4bf" stroke-opacity="0.4"/>
+    <text x="138" y="105" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', ui-monospace, Menlo, monospace" font-size="9" fill="#2dd4bf">SHIPROCKET</text>
+    <rect x="14" y="128" width="162" height="28" rx="5" fill="#0f2544" stroke="#1d3d68"/>
+    <text x="95" y="146" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', ui-monospace, Menlo, monospace" font-size="9" fill="#cbd5e1">ADMIN LABELS + MAIL ORDERS</text>
+  </g>
+  <g transform="translate(28,140)">
+    <text x="0" y="14" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#cbd5e1">Live Production: <tspan fill="#a5b4fc">koreanglowbeauty.in</tspan></text>
+    <text x="0" y="36" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#94a3b8">End-to-end checkout, shipping &amp; admin automation</text>
+    <text x="0" y="58" font-family="Consolas, 'SFMono-Regular', ui-monospace, Menlo, monospace" font-size="10.8" fill="#94a3b8">Showcase Repo · Private Source Code</text>
+  </g>
+  <rect x="28" y="246" width="74" height="24" rx="12" fill="#0d2240" stroke="#818cf8" stroke-opacity="0.45" stroke-width="1"/><text x="65.0" y="262" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', ui-monospace, Menlo, monospace" font-size="10.2" font-weight="600" fill="#cbd5e1">HTML/CSS</text><rect x="110" y="246" width="67" height="24" rx="12" fill="#0d2240" stroke="#818cf8" stroke-opacity="0.45" stroke-width="1"/><text x="143.5" y="262" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', ui-monospace, Menlo, monospace" font-size="10.2" font-weight="600" fill="#cbd5e1">Node.js</text><rect x="185" y="246" width="74" height="24" rx="12" fill="#0d2240" stroke="#818cf8" stroke-opacity="0.45" stroke-width="1"/><text x="222.0" y="262" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', ui-monospace, Menlo, monospace" font-size="10.2" font-weight="600" fill="#cbd5e1">Razorpay</text><rect x="267" y="246" width="88" height="24" rx="12" fill="#0d2240" stroke="#818cf8" stroke-opacity="0.45" stroke-width="1"/><text x="311.0" y="262" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', ui-monospace, Menlo, monospace" font-size="10.2" font-weight="600" fill="#cbd5e1">Shiprocket</text>
+</svg>

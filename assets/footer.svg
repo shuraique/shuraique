@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 80" width="100%">
+  <defs>
+    <linearGradient id="fbg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#050d1a"/>
+      <stop offset="50%" stop-color="#091830"/>
+      <stop offset="100%" stop-color="#050d1a"/>
+    </linearGradient>
+    <linearGradient id="fbar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#2dd4bf"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="80" rx="12" fill="url(#fbg)" stroke="#1d3d68" stroke-width="1"/>
+  <rect x="0" y="0" width="1200" height="3" rx="1.5" fill="url(#fbar)"/>
+  <text x="600" y="36" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#f8fafc" letter-spacing="0.5">SHURAIQUE AHMED KAMAL</text>
+  <text x="600" y="57" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', ui-monospace, Menlo, monospace" font-size="11" fill="#94a3b8">Bhatkal, Karnataka, India · Building production web systems, explainable AI &amp; applied security tools</text>
+</svg>

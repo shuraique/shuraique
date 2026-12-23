@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#050d1a"/>
+      <stop offset="55%" stop-color="#091830"/>
+      <stop offset="100%" stop-color="#0b2545"/>
+    </linearGradient>
+    <linearGradient id="accentBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+    <radialGradient id="glowR" cx="84%" cy="48%" r="36%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.24"/>
+      <stop offset="55%" stop-color="#3b82f6" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e3a5f" stroke-opacity="0.32" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="scan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="320" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#glowR)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="15.5" fill="none" stroke="#1d3d68" stroke-width="1.5"/>
+  <rect x="0" y="314" width="1200" height="6" rx="3" fill="url(#accentBar)"/>
+
+  <!-- Subtle animated scanning beam -->
+  <rect x="-320" y="0" width="320" height="3" fill="url(#scan)">
+    <animate attributeName="x" from="-320" to="1200" dur="6.5s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Right orbital engineering emblem -->
+  <g transform="translate(990,156)">
+    <circle r="106" fill="none" stroke="#3b82f6" stroke-opacity="0.22" stroke-width="1.2" stroke-dasharray="6 6">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="36s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="80" fill="none" stroke="#38bdf8" stroke-opacity="0.38" stroke-width="1.4" stroke-dasharray="44 16">
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="22s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="52" fill="#050d1a" fill-opacity="0.72" stroke="#38bdf8" stroke-opacity="0.5" stroke-width="1.2"/>
+    <text x="0" y="6" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', ui-monospace, Menlo, monospace" font-size="22" font-weight="700" fill="#38bdf8" letter-spacing="1">&lt;SAK/&gt;</text>
+    <!-- Satellite nodes -->
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="18s" repeatCount="indefinite"/>
+      <circle cx="80" cy="0" r="4.5" fill="#38bdf8"/>
+      <circle cx="-80" cy="0" r="3.5" fill="#2dd4bf"/>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="90" to="450" dur="28s" repeatCount="indefinite"/>
+      <circle cx="106" cy="0" r="3.5" fill="#3b82f6"/>
+    </g>
+  </g>
+
+  <!-- Status badge -->
+  <g transform="translate(64,52)">
+    <rect width="308" height="28" rx="14" fill="#0d2342" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1"/>
+    <circle cx="18" cy="14" r="4.5" fill="#2dd4bf">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="32" y="18.5" font-family="Consolas, 'SFMono-Regular', ui-monospace, Menlo, monospace" font-size="11.5" font-weight="600" fill="#cbd5e1" letter-spacing="0.4">OPEN TO SOFTWARE &amp; AI ROLES</text>
+  </g>
+
+  <!-- Main Heading -->
+  <text x="64" y="138" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="48" font-weight="800" fill="#f8fafc" letter-spacing="1.2">SHURAIQUE AHMED KAMAL</text>
+
+  <!-- Subtitle -->
+  <text x="64" y="176" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#38bdf8" letter-spacing="0.3">Software &amp; Full-Stack Developer  •  AI, Data Science &amp; Applied Security</text>
+
+  <!-- Meta line -->
+  <text x="64" y="212" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#94a3b8">B.E. in CSE (Data Science) · AITM, Bhatkal (VTU) · 2023 – 2027</text>
+
+  <!-- KPI chips row -->
+  <g transform="translate(64,238)">
+    <rect x="0" y="0" width="186" height="44" rx="8" fill="#0b1e39" stroke="#1d3d68" stroke-width="1"/>
+    <text x="14" y="20" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#f8fafc">2 Live E-Commerce Sites</text>
+    <text x="14" y="35" font-family="Consolas, 'SFMono-Regular', ui-monospace, Menlo, monospace" font-size="10" fill="#38bdf8">Razorpay · Shiprocket</text>
+
+    <rect x="200" y="0" width="212" height="44" rx="8" fill="#0b1e39" stroke="#1d3d68" stroke-width="1"/>
+    <text x="214" y="20" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#f8fafc">0.9244 ROC-AUC (DME AI)</text>
+    <text x="214" y="35" font-family="Consolas, 'SFMono-Regular', ui-monospace, Menlo, monospace" font-size="10" fill="#2dd4bf">EfficientNet-B3 · Grad-CAM</text>
+
+    <rect x="426" y="0" width="188" height="44" rx="8" fill="#0b1e39" stroke="#1d3d68" stroke-width="1"/>
+    <text x="440" y="20" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#f8fafc">5 Core Engineering Systems</text>
+    <text x="440" y="35" font-family="Consolas, 'SFMono-Regular', ui-monospace, Menlo, monospace" font-size="10" fill="#3b82f6">Web · AI · Security</text>
+  </g>
+</svg>
