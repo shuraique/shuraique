@@ -2,14 +2,12 @@
 
 <img src="assets/hero-banner.svg" alt="Shuraique Ahmed Kamal — Software & Full-Stack Developer" width="100%"/>
 
-<table align="center" width="100%">
-<tr>
-<td width="25%" align="center"><a href="https://www.linkedin.com/in/shuraiq-ahmed"><img src="assets/btn-linkedin.svg" alt="LinkedIn — in/shuraiq-ahmed" width="100%"/></a></td>
-<td width="25%" align="center"><a href="mailto:shuraiqak2005@gmail.com"><img src="assets/btn-email.svg" alt="Email — shuraiqak2005@gmail.com" width="100%"/></a></td>
-<td width="25%" align="center"><a href="https://creamishglow.com/"><img src="assets/btn-creamish.svg" alt="Live Store — creamishglow.com" width="100%"/></a></td>
-<td width="25%" align="center"><a href="https://koreanglowbeauty.in/"><img src="assets/btn-koreanglow.svg" alt="Live Store — koreanglowbeauty.in" width="100%"/></a></td>
-</tr>
-</table>
+<p align="center">
+  <a href="https://www.linkedin.com/in/shuraiq-ahmed"><img src="assets/btn-linkedin.svg" alt="LinkedIn — in/shuraiq-ahmed" width="24%"/></a>
+  <a href="mailto:shuraiqak2005@gmail.com"><img src="assets/btn-email.svg" alt="Email — shuraiqak2005@gmail.com" width="24%"/></a>
+  <a href="https://creamishglow.com/"><img src="assets/btn-creamish.svg" alt="Live Store — creamishglow.com" width="24%"/></a>
+  <a href="https://koreanglowbeauty.in/"><img src="assets/btn-koreanglow.svg" alt="Live Store — koreanglowbeauty.in" width="24%"/></a>
+</p>
 
 <img src="assets/titlecard-anim.svg" alt="Building Production Web, Explainable AI & Applied Security" width="100%"/>
 

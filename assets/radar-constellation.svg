@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="100%">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300">
   <defs>
     <radialGradient id="cbg" cx="50%" cy="50%" r="58%">
       <stop offset="0%" stop-color="#0d284d"/>
