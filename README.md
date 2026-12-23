@@ -22,7 +22,7 @@
 <br/>
 
 - **Production Delivery:** Shipped **2 live commercial e-commerce websites** (**[creamishglow.com](https://creamishglow.com/)** & **[koreanglowbeauty.in](https://koreanglowbeauty.in/)**) integrated with **Razorpay**, **Shiprocket**, **automatic admin shipping labels**, and automated order emails.
-- **Applied AI & Research:** Co-engineered **RetinaXAI**, a multi-task **EfficientNet-B3 + Grad-CAM** retinal screening system trained on **1,548 IDRiD images**, achieving **0.9244 ROC-AUC** on Diabetic Macular Edema detection and **93.75%** sight-threatening DR referral sensitivity.
+- **Applied AI & Research:** Engineered **RetinaXAI**, a multi-task **EfficientNet-B3 + Grad-CAM** retinal screening system trained on **1,548 IDRiD images**, achieving **0.9244 ROC-AUC** on Diabetic Macular Edema detection and **93.75%** sight-threatening DR referral sensitivity.
 - **Full-Stack & Security:** Built **ILMS** (multi-role Flask + SQLite + Vite library platform) and **Face Vault** (local biometric file/folder encryption utility powered by **OpenCV SFace** + **Groq**).
 
 <img src="assets/divider.svg" alt="" width="100%"/>
