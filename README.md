@@ -77,7 +77,7 @@ Privacy-first digital vault securing local files & folders with face enrollment,
 <td width="50%" valign="top">
 <a href="https://www.linkedin.com/in/shuraiq-ahmed"><img src="assets/cta-panel.svg" alt="Let's Build Something Real — Connect on LinkedIn or Email" width="100%"/></a>
 
-**[Open to Internships — Bengaluru / Remote](https://www.linkedin.com/in/shuraiq-ahmed)** · **[Email ↗](mailto:shuraiqak2005@gmail.com)**  
+**[Live Portfolio ↗](https://shuraique.github.io/portfolio/)** · **[LinkedIn ↗](https://www.linkedin.com/in/shuraiq-ahmed)** · **[Email ↗](mailto:shuraiqak2005@gmail.com)**  
 Ready to relocate to **Bengaluru (Bangalore)** for internships & entry-level roles across **Full-Stack Web**, **Data Science / Applied AI**, and **Applied Security**.  
 <sub>`Bhatkal, Karnataka` · `Relocating to Bengaluru` · `AITM (VTU) · 2023–2027`</sub>
 </td>
