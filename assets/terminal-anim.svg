@@ -25,9 +25,9 @@
     <text x="30" y="101" fill="#2dd4bf">➜ ~ <tspan fill="#38bdf8">cat</tspan><tspan fill="#cbd5e1"> live_stores.env  </tspan><tspan fill="#34d399">✓ creamishglow.com (2026)  ✓ koreanglowbeauty.in (2025)  [Razorpay + Shiprocket]</tspan><animate attributeName="opacity" values="0.78;1;0.78" dur="7.5s" begin="1.5s" repeatCount="indefinite"/></text>
     <text x="30" y="131" fill="#2dd4bf">➜ ~ <tspan fill="#38bdf8">python</tspan><tspan fill="#cbd5e1"> eval_retinaxai.py  </tspan><tspan fill="#38bdf8">→ DME ROC-AUC: 0.9244 | Acc: 85.76% | DR QWK: 0.6452 | Severe: 93.75%</tspan><animate attributeName="opacity" values="0.78;1;0.78" dur="7.5s" begin="3.0s" repeatCount="indefinite"/></text>
     <text x="30" y="161" fill="#2dd4bf">➜ ~ <tspan fill="#38bdf8">ls</tspan><tspan fill="#cbd5e1"> ~/systems/  </tspan><tspan fill="#818cf8">RetinaXAI/   creamish-glow/   koreanglow-beauty/   ilms/   face-vault/</tspan><animate attributeName="opacity" values="0.78;1;0.78" dur="7.5s" begin="4.5s" repeatCount="indefinite"/></text>
-    <text x="30" y="191" fill="#2dd4bf">➜ ~ <tspan fill="#38bdf8">status</tspan><tspan fill="#f8fafc"> --availability  </tspan><tspan fill="#34d399">● OPEN TO SOFTWARE, FULL-STACK, AI &amp; APPLIED SECURITY ROLES</tspan></text>
+    <text x="30" y="191" fill="#2dd4bf">➜ ~ <tspan fill="#38bdf8">status</tspan><tspan fill="#f8fafc"> --availability  </tspan><tspan fill="#34d399">● OPEN TO INTERNSHIPS · BENGALURU (BANGALORE) / REMOTE</tspan></text>
   </g>
-  <rect x="655" y="178" width="8" height="16" fill="#38bdf8">
+  <rect x="652" y="178" width="8" height="16" fill="#38bdf8">
     <animate attributeName="opacity" values="1;0;1" dur="0.95s" repeatCount="indefinite"/>
   </rect>
 </svg>

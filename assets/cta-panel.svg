@@ -18,17 +18,17 @@
   <rect width="580" height="300" rx="14" fill="url(#ctag)"/>
   <rect x="0.75" y="0.75" width="578.5" height="298.5" rx="13.5" fill="none" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="6 4"/>
 
-  <g transform="translate(198,38)">
-    <rect width="184" height="24" rx="12" fill="#0d2342" stroke="#34d399" stroke-opacity="0.55"/>
+  <g transform="translate(172,38)">
+    <rect width="236" height="24" rx="12" fill="#0d2342" stroke="#34d399" stroke-opacity="0.55"/>
     <circle cx="16" cy="12" r="3.8" fill="#34d399">
       <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
     </circle>
-    <text x="28" y="15.8" font-family="Consolas, 'SFMono-Regular', ui-monospace, Menlo, monospace" font-size="10" font-weight="700" fill="#f8fafc" letter-spacing="0.8">AVAILABLE TO HIRE</text>
+    <text x="28" y="15.8" font-family="Consolas, 'SFMono-Regular', ui-monospace, Menlo, monospace" font-size="9.5" font-weight="700" fill="#f8fafc" letter-spacing="0.7">INTERNSHIPS · BENGALURU</text>
   </g>
 
   <text x="290" y="114" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="28" font-weight="800" fill="#f8fafc">Let&apos;s Build Something Real</text>
   <text x="290" y="144" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#38bdf8" font-weight="600">Software Engineering · Full-Stack Web · AI &amp; Security</text>
-  <text x="290" y="170" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', ui-monospace, Menlo, monospace" font-size="11.2" fill="#94a3b8">Open to internships &amp; full-time engineering roles</text>
+  <text x="290" y="170" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', ui-monospace, Menlo, monospace" font-size="11.2" fill="#94a3b8">Ready to relocate to Bengaluru (Bangalore) · Open to Remote</text>
 
   <g transform="translate(94,204)">
     <rect width="186" height="44" rx="10" fill="#0a66c2" stroke="#60a5fa" stroke-opacity="0.65" stroke-width="1.2"/>
