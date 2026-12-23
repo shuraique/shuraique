@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="assets/hero-banner.svg" alt="Shuraique Ahmed Kamal — Software & Full-Stack Developer" width="100%"/>
+<img src="assets/hero-live.svg" alt="Shuraique Ahmed Kamal — Software & Full-Stack Developer" width="100%"/>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/shuraiq-ahmed"><img src="assets/btn-linkedin.svg" alt="LinkedIn — in/shuraiq-ahmed" width="24%"/></a>
-  <a href="mailto:shuraiqak2005@gmail.com"><img src="assets/btn-email.svg" alt="Email — shuraiqak2005@gmail.com" width="24%"/></a>
-  <a href="https://creamishglow.com/"><img src="assets/btn-creamish.svg" alt="Live Store — creamishglow.com" width="24%"/></a>
-  <a href="https://koreanglowbeauty.in/"><img src="assets/btn-koreanglow.svg" alt="Live Store — koreanglowbeauty.in" width="24%"/></a>
+  <a href="https://www.linkedin.com/in/shuraiq-ahmed"><img src="assets/card-linkedin.svg" alt="LinkedIn — in/shuraiq-ahmed" width="24%"/></a>
+  <a href="mailto:shuraiqak2005@gmail.com"><img src="assets/card-email.svg" alt="Email — shuraiqak2005@gmail.com" width="24%"/></a>
+  <a href="https://creamishglow.com/"><img src="assets/card-creamish.svg" alt="Live Store — creamishglow.com" width="24%"/></a>
+  <a href="https://koreanglowbeauty.in/"><img src="assets/card-koreanglow.svg" alt="Live Store — koreanglowbeauty.in" width="24%"/></a>
 </p>
 
 <img src="assets/titlecard-anim.svg" alt="Building Production Web, Explainable AI & Applied Security" width="100%"/>
@@ -15,7 +15,7 @@
 
 <img src="assets/divider.svg" alt="" width="100%"/>
 
-<img src="assets/h-about.svg" alt="About Me" width="100%"/>
+<img src="assets/hdr-about.svg" alt="About Me" width="100%"/>
 
 <img src="assets/terminal-anim.svg" alt="Live developer terminal summary" width="100%"/>
 
@@ -27,7 +27,7 @@
 
 <img src="assets/divider.svg" alt="" width="100%"/>
 
-<img src="assets/h-projects.svg" alt="Featured Systems" width="100%"/>
+<img src="assets/hdr-projects.svg" alt="Featured Systems" width="100%"/>
 
 <img src="assets/radar-constellation.svg" alt="Animated constellation of 5 core engineering systems" width="100%"/>
 
@@ -86,7 +86,7 @@ Ready to relocate to **Bengaluru (Bangalore)** for internships & entry-level rol
 
 <img src="assets/divider.svg" alt="" width="100%"/>
 
-<img src="assets/h-stack.svg" alt="Tech Stack & Integrations" width="100%"/>
+<img src="assets/hdr-stack.svg" alt="Tech Stack & Integrations" width="100%"/>
 
 <img src="assets/marquee-stack.svg" alt="Scrolling Tech Stack Marquee" width="100%"/>
 
@@ -96,7 +96,7 @@ Ready to relocate to **Bengaluru (Bangalore)** for internships & entry-level rol
 
 <img src="assets/divider.svg" alt="" width="100%"/>
 
-<img src="assets/h-certs.svg" alt="Education & Certifications" width="100%"/>
+<img src="assets/hdr-certs.svg" alt="Education & Certifications" width="100%"/>
 
 | Area | Details |
 | :--- | :--- |
@@ -107,7 +107,7 @@ Ready to relocate to **Bengaluru (Bangalore)** for internships & entry-level rol
 
 <img src="assets/divider.svg" alt="" width="100%"/>
 
-<img src="assets/h-connect.svg" alt="Connect & Live Activity" width="100%"/>
+<img src="assets/hdr-connect.svg" alt="Connect & Live Activity" width="100%"/>
 
 <div align="center">
 
