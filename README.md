@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero-banner.jpg" alt="Shuraique Ahmed Kamal — Software & Full-Stack Developer" width="100%"/>
+<img src="assets/hero-banner.svg" alt="Shuraique Ahmed Kamal — Software & Full-Stack Developer" width="100%"/>
 
 <table align="center" width="100%">
 <tr>
