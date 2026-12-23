@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero-banner.svg" alt="Shuraique Ahmed Kamal — Software & Full-Stack Developer" width="100%"/>
+<img src="assets/hero-banner.jpg" alt="Shuraique Ahmed Kamal — Software & Full-Stack Developer" width="100%"/>
 
 <table align="center" width="100%">
 <tr>
@@ -30,14 +30,14 @@ I'm **Shuraique Ahmed Kamal**, a **B.E. in CSE (Data Science)** engineer at **An
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/shuraique/RetinaXAI"><img src="assets/poster-dr-dme.svg" alt="RetinaXAI — DR & DME Explainable AI" width="100%"/></a>
+<a href="https://github.com/shuraique/RetinaXAI"><img src="assets/poster-retinaxai.jpg" alt="RetinaXAI — DR & DME Explainable AI" width="100%"/></a>
 
 **[RetinaXAI — DR & DME Explainable AI](https://github.com/shuraique/RetinaXAI)**  
 Multi-task **EfficientNet-B3** model with **Grad-CAM** heatmaps, lesion localization, 6-language clinical workstation (incl. RTL Arabic/Urdu), and triage recommendations trained on **1,548 IDRiD** scans (**0.9244 ROC-AUC**, **6/6** tests passed).  
 <sub>`PyTorch` · `timm` · `EfficientNet-B3` · `Grad-CAM` · `OpenCV` · `Streamlit`</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/shuraique/creamish-glow"><img src="assets/poster-creamish.svg" alt="Creamish Glow" width="100%"/></a>
+<a href="https://github.com/shuraique/creamish-glow"><img src="assets/poster-creamish.jpg" alt="Creamish Glow" width="100%"/></a>
 
 **[Creamish Glow](https://github.com/shuraique/creamish-glow)** · **[Live Site ↗](https://creamishglow.com/)**  
 Live skincare e-commerce platform with **Razorpay** payments, **Shiprocket** fulfillment, **automatic admin shipping-label generation**, and automated order email notifications. *(Showcase repo — private backend.)*  
@@ -46,14 +46,14 @@ Live skincare e-commerce platform with **Razorpay** payments, **Shiprocket** ful
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/shuraique/koreanglow-beauty"><img src="assets/poster-koreanglow.svg" alt="KoreanGlow Beauty" width="100%"/></a>
+<a href="https://github.com/shuraique/koreanglow-beauty"><img src="assets/poster-koreanglow.jpg" alt="KoreanGlow Beauty" width="100%"/></a>
 
 **[KoreanGlow Beauty](https://github.com/shuraique/koreanglow-beauty)** · **[Live Site ↗](https://koreanglowbeauty.in/)**  
 Production commercial beauty store featuring end-to-end cart/checkout, **Razorpay** checkout verification, **Shiprocket** courier labels, and transactional email orders. *(Showcase repo — private backend.)*  
 <sub>`HTML` · `CSS` · `Tailwind CSS` · `Node.js` · `Razorpay` · `Shiprocket`</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/shuraique/ilms"><img src="assets/poster-ilms.svg" alt="ILMS" width="100%"/></a>
+<a href="https://github.com/shuraique/ilms"><img src="assets/poster-ilms.jpg" alt="ILMS" width="100%"/></a>
 
 **[ILMS — Integrated Library Management System](https://github.com/shuraique/ilms)**  
 Full-stack multi-role library system (**Member / Librarian / Admin**) with 100 auto-seeded books, multi-field search, 7-day loans, FIFO reservation queues, and automated **INR 5/day** overdue fines.  
@@ -62,7 +62,7 @@ Full-stack multi-role library system (**Member / Librarian / Admin**) with 100 a
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/shuraique/face-vault"><img src="assets/poster-face-vault.svg" alt="Face Vault" width="100%"/></a>
+<a href="https://github.com/shuraique/face-vault"><img src="assets/poster-face-vault.jpg" alt="Face Vault" width="100%"/></a>
 
 **[Face Vault — Biometric Digital Vault](https://github.com/shuraique/face-vault)**  
 Privacy-first digital vault securing local files & folders with face enrollment, in-place encryption, **OpenCV SFace** verification, and a **Groq**-powered Q&A assistant.  
